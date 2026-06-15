@@ -21,7 +21,7 @@ export function CtaSection() {
                 <Custom.Badge>7 DIAS</Custom.Badge>
               </div>
               <Custom.Description>
-                Material completo para uma semana de aprendizado transformador.
+                Material completo para um aprendizado transformador.
               </Custom.Description>
             </Custom.Header>
             <Custom.Body>

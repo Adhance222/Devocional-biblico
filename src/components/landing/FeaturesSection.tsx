@@ -26,7 +26,7 @@ export function FeaturesSection() {
                 <span className="text-text-muted font-bold text-sm uppercase">Oferta Especial</span>
               </div>
               <p className="text-text-muted text-xs mb-6">
-                Material completo para uma semana de aprendizado transformador.
+                Material completo para um aprendizado transformador.
               </p>
               
               <div className="flex items-baseline gap-2 mb-8">
