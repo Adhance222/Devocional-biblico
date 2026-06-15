@@ -5,27 +5,8 @@ import { FadeInSection } from './FadeInSection';
 
 const faqs = [
   {
-    question: "O que está incluído no material pago?",
-    answer: (
-      <div className="space-y-2">
-        <p>Você recebe acesso completo ao Devocional Kids 7 Dias de Aventura na Bíblia, que inclui:</p>
-        <ul className="space-y-1 pl-1">
-          <li>7 Histórias Bíblicas Ilustradas em PDF</li>
-          <li>7 Atividades para Colorir e Criar</li>
-          <li>Guia de Oração para a Família</li>
-          <li>Bônus: Guia 'Como criar um altar familiar divertido'</li>
-        </ul>
-        <p className="pt-2">Tudo em arquivos digitais de alta qualidade, prontos para imprimir ou usar no tablet.</p>
-      </div>
-    )
-  },
-  {
-    question: "Qual é o valor e como funciona o pagamento?",
-    answer: "O investimento é de R$ 27,00 — pagamento único, sem mensalidade e sem surpresas. Aceitamos cartão de crédito, débito, Pix e boleto. O pagamento é processado com total segurança pela plataforma Kiwify ou Hotmart."
-  },
-  {
-    question: "Como recebo o material após o pagamento?",
-    answer: "Imediatamente após a confirmação do pagamento você recebe um e-mail com o link de acesso. No caso de Pix e cartão, o acesso é liberado na hora. Para boleto, em até 1-3 dias úteis após a compensação."
+    question: "Como recebo o material após o download?",
+    answer: "Imediatamente após preencher seus dados, você receberá um e-mail com o link de acesso direto ao material. Certifique-se de verificar sua caixa de entrada e também a pasta de spam ou promoções."
   },
   {
     question: "Funciona para qual faixa etária?",
@@ -46,17 +27,17 @@ const faqs = [
           <li>Salas de aula de escolas cristãs</li>
           <li>Grupos de crianças em igrejas e ministérios</li>
         </ul>
-        <p className="pt-2">Você pode imprimir quantas cópias precisar para uso pessoal e ministerial.</p>
+        <p className="pt-2">Você pode imprimir quantas cópias precisar para seu uso pessoal e ministerial.</p>
       </div>
     )
   },
   {
     question: "Tem garantia? E se eu não gostar?",
-    answer: "Sim! Oferecemos garantia incondicional de 7 dias. Se por qualquer motivo você não ficar satisfeito, basta enviar um e-mail para o nosso suporte e devolvemos 100% do seu dinheiro — sem perguntas, sem burocracia. Você não tem nada a perder e muito a ganhar."
+    answer: "Sim! Oferecemos garantia incondicional de 7 dias. Mesmo sendo um material gratuito, queremos que você tenha a melhor experiência. Se por qualquer motivo você não ficar satisfeito com a qualidade, sinta-se à vontade para nos dar seu feedback para melhorarmos cada vez mais."
   },
   {
     question: "Vou receber atualizações futuras do material?",
-    answer: "Sim! Quem adquire o material hoje recebe todas as atualizações futuras sem custo adicional. Sempre que lançarmos novos conteúdos ou melhorias, você será notificado por e-mail com acesso garantido."
+    answer: "Sim! Ao baixar o material hoje, você entra para nossa lista VIP e receberá notificações sobre novos conteúdos, melhorias e materiais complementares diretamente no seu e-mail."
   }
 ];
 
@@ -79,7 +60,7 @@ export function FaqSection() {
               Perguntas Frequentes
             </h2>
             <p className="text-text-muted font-body text-lg">
-              Respondemos tudo para você comprar com total segurança.
+              Respondemos tudo para você baixar com total segurança.
             </p>
           </div>
 
@@ -115,10 +96,10 @@ export function FaqSection() {
               Garantia Incondicional de 7 Dias
             </h3>
             <p className="text-text-muted font-body text-[0.95rem] mb-6 leading-relaxed">
-              Se você não ficar 100% satisfeito com o material, devolvemos cada centavo do seu investimento. Sem questionamentos. Sem burocracia. Sua confiança vale mais do que qualquer venda.
+              Se você não ficar 100% satisfeito com o material, sua confiança vale mais do que qualquer coisa. Oferecemos suporte total para garantir que você e seu filho tenham a melhor experiência de aprendizado.
             </p>
             <p className="text-[#27AE60] font-body text-[0.85rem] font-black uppercase tracking-wider flex items-center justify-center gap-2">
-              <span className="text-lg">✓</span> Risco zero para você
+              <span className="text-lg">✓</span> Satisfação garantida
             </p>
           </div>
         </FadeInSection>
