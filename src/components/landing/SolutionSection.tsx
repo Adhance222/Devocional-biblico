@@ -46,12 +46,6 @@ export function SolutionSection() {
                 Recursos visuais e temas relevantes que captam a atenção até dos pequenos mais agitados.
               </p>
             </div>
-
-            <div className="pt-6">
-              <a href="#download" className="inline-block bg-accent text-white font-extrabold uppercase py-4 px-10 rounded-md shadow-btn transition-all duration-150 hover:-translate-y-0.5 hover:brightness-90 active:translate-y-0">
-                QUERO BAIXAR AGORA!
-              </a>
-            </div>
           </FadeInSection>
         </div>
       </div>
