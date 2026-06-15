@@ -1,4 +1,3 @@
-import { Navbar } from '@/components/landing/Navbar';
 import { Hero } from '@/components/landing/Hero';
 import { ProductCards } from '@/components/landing/ProductCards';
 import { ProductDetail } from '@/components/landing/ProductDetail';
@@ -9,7 +8,6 @@ import { EmailCapture } from '@/components/landing/EmailCapture';
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <Navbar />
       <Hero />
       <ProductCards />
       <ProductDetail />
