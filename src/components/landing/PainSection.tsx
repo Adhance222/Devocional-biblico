@@ -18,18 +18,18 @@ const pains = [
 export function PainSection() {
   return (
     <section className="bg-background py-20 px-4">
-      <div className="max-w-4xl mx-auto space-y-12">
+      <div className="max-w-5xl mx-auto space-y-12">
         <FadeInSection>
           <h2 className="text-3xl md:text-4xl text-center font-headline text-text leading-tight">
             Você já se sentiu assim?
           </h2>
         </FadeInSection>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {pains.map((pain, index) => (
             <FadeInSection key={index} delay={index * 100}>
-              <div className="bg-white rounded-[12px] border-l-4 border-accent p-6 shadow-sm h-full flex flex-col justify-center">
-                <p className="font-body text-[0.9rem] text-text-muted leading-relaxed">
+              <div className="bg-white rounded-[16px] border-l-4 border-accent p-8 shadow-sm h-full flex flex-col justify-center min-h-[180px]">
+                <p className="font-body text-lg md:text-xl text-text-muted leading-relaxed font-medium">
                   {pain.text}
                 </p>
               </div>
