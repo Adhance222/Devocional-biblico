@@ -62,7 +62,7 @@ export function FeaturesSection() {
               </ul>
 
               <div className="pt-2">
-                <a href="#checkout" className="w-full inline-block bg-primary text-white font-extrabold uppercase py-4 rounded-md shadow-lg text-center transition-all duration-150 hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0">
+                <a href="https://checkoutseguro.ru/checkout/cmqeit8rg08ko01pwpum8uigy?offer=j7rodp5" className="w-full inline-block bg-primary text-white font-extrabold uppercase py-4 rounded-md shadow-lg text-center transition-all duration-150 hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0">
                   COMPRE AGORA!
                 </a>
               </div>
