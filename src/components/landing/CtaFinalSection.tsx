@@ -4,6 +4,14 @@ import React from 'react';
 import { FadeInSection } from './FadeInSection';
 
 export function CtaFinalSection() {
+  const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    const element = document.getElementById('oferta');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <section className="bg-primary py-24 px-4 text-center">
       <div className="max-w-4xl mx-auto space-y-10">
@@ -17,7 +25,11 @@ export function CtaFinalSection() {
           </p>
           
           <div className="pt-8">
-            <a href="#oferta" className="inline-block bg-accent text-white font-extrabold uppercase py-5 px-12 rounded-md shadow-2xl text-lg transition-all duration-150 hover:-translate-y-1 hover:brightness-90 active:translate-y-0 scale-110">
+            <a 
+              href="#oferta" 
+              onClick={handleScroll}
+              className="inline-block bg-accent text-white font-extrabold uppercase py-5 px-12 rounded-md shadow-2xl text-lg transition-all duration-150 hover:-translate-y-1 hover:brightness-90 active:translate-y-0 scale-110"
+            >
               COMPRE AGORA POR APENAS R$ 9,90!
             </a>
           </div>

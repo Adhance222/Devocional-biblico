@@ -15,12 +15,12 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: smooth !important;
 }
 
 @layer components {
   .btn-accent {
-    @apply bg-accent text-white font-extrabold uppercase py-4 px-8 rounded-md shadow-btn transition-transform duration-150 hover:-translate-y-0.5 active:translate-y-0;
+    @apply bg-accent text-white font-extrabold uppercase py-4 px-8 rounded-md shadow-btn transition-all duration-150 hover:-translate-y-0.5 active:translate-y-0;
   }
   
   .star-badge {

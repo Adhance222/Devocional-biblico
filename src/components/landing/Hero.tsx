@@ -1,7 +1,17 @@
+'use client';
+
 import React from 'react';
 import Image from 'next/image';
 
 export function Hero() {
+  const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    const element = document.getElementById('oferta');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <section className="relative pt-32 pb-16 md:pt-40 md:pb-24 px-4 overflow-hidden min-h-[600px] flex items-center justify-center">
       <div className="absolute inset-0 z-0">
@@ -24,7 +34,11 @@ export function Hero() {
         </p>
         
         <div className="pt-8">
-          <a href="#oferta" className="inline-block btn-accent scale-110">
+          <a 
+            href="#oferta" 
+            onClick={handleScroll}
+            className="inline-block btn-accent scale-110"
+          >
             COMPRE AGORA!
           </a>
         </div>
