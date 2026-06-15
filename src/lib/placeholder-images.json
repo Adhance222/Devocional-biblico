@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-illustration",
+      "description": "Happy children learning from the bible",
+      "imageUrl": "https://picsum.photos/seed/kids1/600/400",
+      "imageHint": "children bible"
+    },
+    {
+      "id": "product-detail",
+      "description": "Biblical devotional book cover for children",
+      "imageUrl": "https://picsum.photos/seed/devotional/400/400",
+      "imageHint": "book children"
+    },
+    {
+      "id": "cta-adventure",
+      "description": "Bible adventure illustration",
+      "imageUrl": "https://picsum.photos/seed/adventure/300/200",
+      "imageHint": "adventure bible"
+    }
+  ]
 }
