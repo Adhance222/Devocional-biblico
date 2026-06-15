@@ -7,7 +7,7 @@ export function CtaSection() {
     <section className="bg-background-alt py-16 px-4">
       <div className="max-w-4xl mx-auto flex flex-col items-center text-center space-y-12">
         
-        {/* Container de Cards */}
+        {/* Container de Cards Modernos */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
           
           {/* Card 1: Oferta Grátis */}
