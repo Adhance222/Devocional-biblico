@@ -29,7 +29,7 @@ export function PainSection() {
           {pains.map((pain, index) => (
             <FadeInSection key={index} delay={index * 100}>
               <div className="bg-white rounded-[16px] border-l-4 border-accent p-8 shadow-sm h-full flex flex-col justify-center min-h-[180px]">
-                <p className="font-body text-lg md:text-xl text-text-muted leading-relaxed font-medium">
+                <p className="font-body text-xl md:text-2xl text-text-muted leading-relaxed font-medium">
                   {pain.text}
                 </p>
               </div>

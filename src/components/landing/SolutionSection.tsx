@@ -9,7 +9,6 @@ export function SolutionSection() {
     <section className="bg-background py-20 px-4">
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12 md:gap-20">
         
-        {/* Imagem com Badge */}
         <div className="relative w-full max-w-[320px] md:w-1/2 flex-shrink-0">
           <FadeInSection direction="left">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-card border-4 border-white">
@@ -20,7 +19,6 @@ export function SolutionSection() {
                 className="object-cover"
                 data-ai-hint="bible children"
               />
-              {/* Badge Estrela */}
               <div className="absolute -top-6 -right-6 bg-primary-light text-text font-headline text-[10px] md:text-xs p-5 z-10 flex items-center justify-center text-center shadow-lg"
                    style={{ clipPath: 'polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)' }}>
                 BAIXE<br/>GRÁTIS!
@@ -29,7 +27,6 @@ export function SolutionSection() {
           </FadeInSection>
         </div>
 
-        {/* Texto Solução */}
         <div className="flex-1 space-y-8 text-center md:text-left">
           <FadeInSection direction="right">
             <div className="space-y-4">

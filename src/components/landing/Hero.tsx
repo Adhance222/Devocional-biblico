@@ -4,7 +4,6 @@ import Image from 'next/image';
 export function Hero() {
   return (
     <section className="relative pt-32 pb-16 md:pt-40 md:pb-24 px-4 overflow-hidden min-h-[600px] flex items-center justify-center">
-      {/* Background Image Container */}
       <div className="absolute inset-0 z-0">
         <Image
           src="https://i.postimg.cc/rwcNHVLc/Chat-GPT-Image-14-de-jun-de-2026-21-40-16.png"
@@ -13,7 +12,6 @@ export function Hero() {
           className="object-cover"
           priority
         />
-        {/* Overlay para legibilidade */}
         <div className="absolute inset-0 bg-black/40" />
       </div>
 
