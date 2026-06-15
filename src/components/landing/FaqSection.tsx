@@ -5,8 +5,8 @@ import { FadeInSection } from './FadeInSection';
 
 const faqs = [
   {
-    question: "Como recebo o material após o download?",
-    answer: "Imediatamente após preencher seus dados, você receberá um e-mail com o link de acesso direto ao material. Certifique-se de verificar sua caixa de entrada e também a pasta de spam ou promoções."
+    question: "Como recebo o material após o pagamento?",
+    answer: "Imediatamente após pagamento, você receberá um e-mail com o link de acesso direto ao material. Certifique-se de verificar sua caixa de entrada e também a pasta de spam ou promoções."
   },
   {
     question: "Funciona para qual faixa etária?",
@@ -33,11 +33,11 @@ const faqs = [
   },
   {
     question: "Tem garantia? E se eu não gostar?",
-    answer: "Sim! Oferecemos garantia incondicional de 7 dias. Mesmo sendo um material gratuito, queremos que você tenha a melhor experiência. Se por qualquer motivo você não ficar satisfeito com a qualidade, sinta-se à vontade para nos dar seu feedback para melhorarmos cada vez mais."
+    answer: "Sim! Oferecemos garantia incondicional de 7 dias. Mesmo sendo um material online, queremos que você tenha a melhor experiência. Se por qualquer motivo você não ficar satisfeito com a qualidade, sinta-se à vontade para solicitar o reembolso."
   },
   {
     question: "Vou receber atualizações futuras do material?",
-    answer: "Sim! Ao baixar o material hoje, você entra para nossa lista VIP e receberá notificações sobre novos conteúdos, melhorias e materiais complementares diretamente no seu e-mail."
+    answer: "Sim! Ao comprar o nosso material hoje, você entra para nossa lista VIP e receberá notificações sobre novos conteúdos, melhorias e materiais complementares diretamente no seu e-mail."
   }
 ];
 
@@ -59,9 +59,6 @@ export function FaqSection() {
             <h2 className="text-3xl md:text-4xl font-headline text-text leading-tight">
               Perguntas Frequentes
             </h2>
-            <p className="text-text-muted font-body text-lg">
-              Respondemos tudo para você baixar com total segurança.
-            </p>
           </div>
 
           <div className="space-y-0">
@@ -91,7 +88,6 @@ export function FaqSection() {
 
           {/* Bloco de Garantia */}
           <div className="mt-20 bg-white rounded-2xl border-2 border-dashed border-[#27AE60] p-8 md:p-10 max-w-[480px] mx-auto text-center shadow-lg transition-transform hover:scale-[1.02]">
-            <div className="text-6xl mb-6">🛡️</div>
             <h3 className="text-text font-headline text-2xl mb-4 leading-tight">
               Garantia Incondicional de 7 Dias
             </h3>
