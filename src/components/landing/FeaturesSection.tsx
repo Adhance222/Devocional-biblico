@@ -44,15 +44,23 @@ export function FeaturesSection() {
               <ul className="space-y-4 flex-1">
                 <li className="flex items-start gap-3 text-sm text-text-muted">
                   <Check className="w-5 h-5 text-[#27AE60] font-bold shrink-0" />
-                  <span>7 Histórias Bíblicas Ilustradas</span>
-                </li>
-                <li className="flex items-start gap-3 text-sm text-text-muted">
-                  <Check className="w-5 h-5 text-[#27AE60] font-bold shrink-0" />
-                  <span>Atividades para Colorir e Criar</span>
+                  <span>Atividades Criativas e Educativas</span>
                 </li>
                 <li className="flex items-start gap-3 text-sm text-text-muted">
                   <Check className="w-5 h-5 text-[#27AE60] font-bold shrink-0" />
                   <span>Guia de Oração para a Família</span>
+                </li>
+                <li className="flex items-start gap-3 text-sm text-text-muted">
+                  <Check className="w-5 h-5 text-[#27AE60] font-bold shrink-0" />
+                  <span>Conteúdo Inclusivo (Autismo, TDAH e Dislexia)</span>
+                </li>
+                <li className="flex items-start gap-3 text-sm text-text-muted">
+                  <Check className="w-5 h-5 text-[#27AE60] font-bold shrink-0" />
+                  <span>Acesso Vitalício</span>
+                </li>
+                <li className="flex items-start gap-3 text-sm text-text-muted">
+                  <Check className="w-5 h-5 text-[#27AE60] font-bold shrink-0" />
+                  <span>Atualizações Gratuitas para Sempre</span>
                 </li>
               </ul>
             </div>

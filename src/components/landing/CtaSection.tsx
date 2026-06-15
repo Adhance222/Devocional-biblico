@@ -36,16 +36,24 @@ export function CtaSection() {
               <Custom.List>
                 <Custom.ListItem>
                   <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                  <span>7 Histórias Bíblicas Ilustradas</span>
-                </li>
-                <li className="flex items-start gap-3 text-sm text-text-muted">
-                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                  <span>Atividades para Colorir e Criar</span>
-                </li>
-                <li className="flex items-start gap-3 text-sm text-text-muted">
+                  <span>Atividades Criativas e Educativas</span>
+                </Custom.ListItem>
+                <Custom.ListItem>
                   <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                   <span>Guia de Oração para a Família</span>
-                </li>
+                </Custom.ListItem>
+                <Custom.ListItem>
+                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                  <span>Conteúdo Inclusivo (Autismo, TDAH e Dislexia)</span>
+                </Custom.ListItem>
+                <Custom.ListItem>
+                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                  <span>Acesso Vitalício</span>
+                </Custom.ListItem>
+                <Custom.ListItem>
+                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                  <span>Atualizações Gratuitas para Sempre</span>
+                </Custom.ListItem>
               </Custom.List>
             </Custom.Body>
           </Custom.Card>
