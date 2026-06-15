@@ -1,6 +1,7 @@
 import { Hero } from '@/components/landing/Hero';
 import { PainSection } from '@/components/landing/PainSection';
 import { SolutionSection } from '@/components/landing/SolutionSection';
+import { SeparatorImage } from '@/components/landing/SeparatorImage';
 import { FeaturesSection } from '@/components/landing/FeaturesSection';
 import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
 import { FaqSection } from '@/components/landing/FaqSection';
@@ -12,6 +13,7 @@ export default function Home() {
       <Hero />
       <PainSection />
       <SolutionSection />
+      <SeparatorImage />
       <FeaturesSection />
       <TestimonialsSection />
       <FaqSection />
