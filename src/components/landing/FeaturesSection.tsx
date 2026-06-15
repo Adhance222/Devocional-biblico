@@ -31,7 +31,7 @@ export function FeaturesSection() {
               
               <div className="flex items-baseline gap-2 mb-8">
                 <span className="text-[0.85rem] text-[#999] line-through">R$ 47,00</span>
-                <span className="text-3xl md:text-4xl font-headline font-black text-secondary">GRÁTIS</span>
+                <span className="text-3xl md:text-4xl font-headline font-black text-secondary">R$ 9,90</span>
                 <span className="text-text-muted/60 text-xs">/único</span>
               </div>
 
