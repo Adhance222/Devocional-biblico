@@ -26,7 +26,7 @@ export function ProductDetail() {
         <div className="flex-1 space-y-6 text-center md:text-left">
           <div className="space-y-2">
             <span className="text-secondary font-extrabold uppercase tracking-widest text-sm">
-              DEVOCIONAL GRATUITO
+              DEVOCIONAL
             </span>
             <h2 className="text-2xl md:text-3xl leading-tight">
               Um devocional infantil que vai te ajudar a ensinar com{' '}

@@ -3,7 +3,6 @@
 import React from 'react';
 import Image from 'next/image';
 import { FadeInSection } from './FadeInSection';
-import { Star } from 'lucide-react';
 
 export function SolutionSection() {
   return (
@@ -35,7 +34,7 @@ export function SolutionSection() {
           <FadeInSection direction="right">
             <div className="space-y-4">
               <span className="text-secondary font-extrabold uppercase tracking-[0.15em] text-sm block">
-                DEVOCIONAL GRATUITO
+                DEVOCIONAL
               </span>
               <h2 className="text-3xl md:text-4xl font-headline text-text leading-tight">
                 Um devocional infantil que vai te ajudar a ensinar com{' '}
