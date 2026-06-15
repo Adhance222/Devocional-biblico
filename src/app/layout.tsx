@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Academia Kids — Devocional Infantil',
-  description: 'Ensinar a Bíblia às crianças é mais fácil e divertido do que parece!',
+  description: 'Ensinar a Bíblia ao seu filho é mais divertido e fácil do que parece!',
 };
 
 export default function RootLayout({
