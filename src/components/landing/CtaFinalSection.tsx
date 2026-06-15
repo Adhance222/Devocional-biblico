@@ -9,13 +9,11 @@ export function CtaFinalSection() {
       <div className="max-w-4xl mx-auto space-y-10">
         <FadeInSection>
           <h2 className="text-white text-3xl md:text-4xl lg:text-5xl font-headline leading-tight">
-            Baixe gratuitamente o{' '}
-            <span className="underline decoration-white underline-offset-8">Devocional Kids 7 Dias de Aventura na Bíblia</span>{' '}
-            e comece agora a ensinar com mais confiança e propósito.
+            Comece agora a ensinar com mais confiança e propósito.
           </h2>
           
           <p className="text-white/80 text-lg md:text-xl font-body pt-4">
-            100% gratuito. Sem cartão de crédito. Acesso imediato.
+            Acesso imediato.
           </p>
           
           <div className="pt-8">
