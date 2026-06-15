@@ -39,7 +39,7 @@ export function Hero() {
             onClick={handleScroll}
             className="inline-block btn-accent scale-110"
           >
-            COMPRE AGORA!
+            Baixe agora e comece hoje mesmo!
           </a>
         </div>
       </div>
