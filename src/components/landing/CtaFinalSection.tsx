@@ -13,7 +13,7 @@ export function CtaFinalSection() {
           </h2>
           
           <p className="text-white/80 text-lg md:text-xl font-body pt-4">
-            Acesso imediato após a confirmação.
+            Acesso imediato.
           </p>
           
           <div className="pt-8">
