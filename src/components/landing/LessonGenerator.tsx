@@ -5,8 +5,8 @@ import { generatePersonalizedLessonSample } from '@/ai/flows/generate-personaliz
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
-import { Sparkles, BookOpen, Loader2 } from 'lucide-react';
+import { Sparkles, BookOpen, Loader2, Star } from 'lucide-react';
+import * as Custom from '@/components/ui/custom-card';
 
 export function LessonGenerator() {
   const [age, setAge] = useState<number>(5);
@@ -29,66 +29,99 @@ export function LessonGenerator() {
   return (
     <section className="bg-background py-16 px-4 border-t border-primary/10">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-10 space-y-4">
-          <h2 className="text-2xl md:text-3xl text-secondary">
+        <div className="text-center mb-12 space-y-4">
+          <h2 className="text-3xl md:text-4xl text-secondary font-headline">
             Crie sua própria dica de lição personalizada!
           </h2>
-          <p className="text-text-muted">Nossa IA ajuda você a adaptar temas bíblicos para a idade certa.</p>
+          <p className="text-text-muted max-w-xl mx-auto">
+            Nossa IA ajuda você a adaptar temas bíblicos para a idade certa.
+          </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 items-start">
-          <Card className="border-none shadow-card bg-white">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2 font-headline text-primary">
-                <BookOpen className="w-5 h-5" /> Parâmetros da Lição
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="space-y-2">
-                <Label htmlFor="age">Idade da Criança</Label>
-                <Input 
-                  id="age" 
-                  type="number" 
-                  min={1} 
-                  max={18} 
-                  value={age} 
-                  onChange={(e) => setAge(parseInt(e.target.value))}
-                  className="border-primary/20 focus-visible:ring-primary"
-                />
+        <div className="grid md:grid-cols-2 gap-8 items-stretch">
+          {/* Card de Inputs */}
+          <Custom.Card>
+            <Custom.Header>
+              <div className="flex items-center justify-between mb-2">
+                <div className="flex items-center gap-2 text-primary font-headline">
+                  <BookOpen className="w-5 h-5" />
+                  <span>Parâmetros</span>
+                </div>
+                <Custom.Badge>INTELIGÊNCIA ARTIFICIAL</Custom.Badge>
               </div>
-              <div className="space-y-2">
-                <Label htmlFor="topic">Tema Bíblico</Label>
-                <Input 
-                  id="topic" 
-                  placeholder="Ex: Noé, Oração, Gratidão..." 
-                  value={topic} 
-                  onChange={(e) => setTopic(e.target.value)}
-                  className="border-primary/20 focus-visible:ring-primary"
-                />
+              <Custom.Description>
+                Configure os detalhes para gerar sua sugestão.
+              </Custom.Description>
+            </Custom.Header>
+            <Custom.Body>
+              <div className="space-y-4">
+                <div className="space-y-2">
+                  <Label htmlFor="age" className="text-text-muted font-bold">Idade da Criança</Label>
+                  <Input 
+                    id="age" 
+                    type="number" 
+                    min={1} 
+                    max={18} 
+                    value={age} 
+                    onChange={(e) => setAge(parseInt(e.target.value))}
+                    className="border-primary/20 focus-visible:ring-primary h-12 text-lg"
+                  />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="topic" className="text-text-muted font-bold">Tema Bíblico</Label>
+                  <Input 
+                    id="topic" 
+                    placeholder="Ex: Noé, Oração, Gratidão..." 
+                    value={topic} 
+                    onChange={(e) => setTopic(e.target.value)}
+                    className="border-primary/20 focus-visible:ring-primary h-12 text-lg"
+                  />
+                </div>
+                <Button 
+                  onClick={handleGenerate} 
+                  disabled={loading}
+                  className="w-full bg-primary hover:bg-primary-dark text-white font-extrabold h-14 rounded-xl shadow-lg transition-all active:scale-95"
+                >
+                  {loading ? <Loader2 className="animate-spin" /> : <Sparkles className="mr-2 h-5 w-5" />}
+                  {loading ? 'GERANDO LIÇÃO...' : 'GERAR DICA PERSONALIZADA'}
+                </Button>
               </div>
-              <Button 
-                onClick={handleGenerate} 
-                disabled={loading}
-                className="w-full bg-primary hover:bg-primary-dark text-white font-bold h-12"
-              >
-                {loading ? <Loader2 className="animate-spin" /> : <Sparkles className="mr-2 h-4 w-4" />}
-                {loading ? 'Gerando...' : 'Gerar Dica Personalizada'}
-              </Button>
-            </CardContent>
-          </Card>
+            </Custom.Body>
+          </Custom.Card>
 
-          <div className="space-y-4">
-            {tip ? (
-              <div className="bg-primary-light/20 p-6 rounded-lg border-2 border-dashed border-primary/30 min-h-[200px] flex flex-col justify-center animate-fade-in-up">
-                <p className="font-headline text-secondary mb-2">Dica sugerida:</p>
-                <p className="text-lg leading-relaxed">{tip}</p>
+          {/* Card de Resultado */}
+          <Custom.Card className={!tip ? 'opacity-90' : ''}>
+            <Custom.Header>
+              <div className="flex items-center gap-2 text-secondary font-headline">
+                <Star className="w-5 h-5 fill-secondary" />
+                <span>Resultado</span>
               </div>
-            ) : (
-              <div className="bg-background-alt p-6 rounded-lg border-2 border-dashed border-black/5 min-h-[200px] flex flex-col items-center justify-center text-center opacity-60">
-                <p className="text-sm">A dica aparecerá aqui...</p>
-              </div>
-            )}
-          </div>
+              <Custom.Description>
+                A sugestão personalizada para sua aula ou devocional.
+              </Custom.Description>
+            </Custom.Header>
+            <Custom.Body className="flex flex-col justify-center min-h-[200px]">
+              {tip ? (
+                <div className="animate-fade-in-up space-y-4">
+                  <Custom.Separator>Sua Lição</Custom.Separator>
+                  <div className="bg-primary-light/10 p-4 rounded-lg border border-primary/10">
+                    <p className="text-lg leading-relaxed text-text font-medium">
+                      {tip}
+                    </p>
+                  </div>
+                </div>
+              ) : (
+                <div className="text-center space-y-4 opacity-50">
+                  <div className="w-16 h-16 bg-primary-light/20 rounded-full flex items-center justify-center mx-auto">
+                    <BookOpen className="w-8 h-8 text-primary" />
+                  </div>
+                  <p className="text-text-muted italic">
+                    Preencha os campos ao lado e clique em gerar para ver sua dica aqui...
+                  </p>
+                </div>
+              )}
+            </Custom.Body>
+          </Custom.Card>
         </div>
       </div>
     </section>
