@@ -13,7 +13,7 @@ export function SolutionSection() {
           <FadeInSection direction="left">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-card border-4 border-white">
               <Image 
-                src="https://picsum.photos/seed/solution/600/750" 
+                src="https://i.postimg.cc/7hndFBbx/Captura-de-tela-2026-06-14-221521.png" 
                 alt="Devocional Infantil"
                 fill
                 className="object-cover"
