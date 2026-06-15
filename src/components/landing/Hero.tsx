@@ -12,8 +12,8 @@ export function Hero() {
         <h1 className="text-white text-3xl md:text-5xl lg:text-6xl drop-shadow-md leading-tight">
           Ensinar a Bíblia ao seu filho é mais divertido e fácil do que parece!
         </h1>
-        <p className="text-white/90 text-lg md:text-xl max-w-md mx-auto font-body">
-          O Devocional gratuito da Academia Kids foi pensado para você ensinar a Palavra de Deus com propósito — seja na sala de aula ou no lar. Baixe agora e comece hoje mesmo!
+        <p className="text-white/90 text-lg md:text-xl max-w-2xl mx-auto font-body">
+          Ensine seu filho de forma leve e divertida! Com atividades e brincadeiras educativas, você terá mais clareza, segurança e criatividade para transmitir valores e ensinamentos importantes.
         </p>
         
         <div className="pt-4">
