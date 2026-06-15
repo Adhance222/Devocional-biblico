@@ -32,10 +32,6 @@ const faqs = [
     )
   },
   {
-    question: "Tem garantia? E se eu não gostar?",
-    answer: "Sim! Oferecemos garantia incondicional de 7 dias. Mesmo sendo um material online, queremos que você tenha a melhor experiência. Se por qualquer motivo você não ficar satisfeito com a qualidade, sinta-se à vontade para solicitar o reembolso."
-  },
-  {
     question: "Vou receber atualizações futuras do material?",
     answer: "Sim! Ao comprar o nosso material hoje, você entra para nossa lista VIP e receberá notificações sobre novos conteúdos, melhorias e materiais complementares diretamente no seu e-mail."
   }
@@ -84,19 +80,6 @@ export function FaqSection() {
                 </div>
               </div>
             ))}
-          </div>
-
-          {/* Bloco de Garantia */}
-          <div className="mt-20 bg-white rounded-2xl border-2 border-dashed border-[#27AE60] p-8 md:p-10 max-w-[480px] mx-auto text-center shadow-lg transition-transform hover:scale-[1.02]">
-            <h3 className="text-text font-headline text-2xl mb-4 leading-tight">
-              Garantia Incondicional de 7 Dias
-            </h3>
-            <p className="text-text-muted font-body text-[0.95rem] mb-6 leading-relaxed">
-              Se você não ficar 100% satisfeito com o material, sua confiança vale mais do que qualquer coisa. Oferecemos suporte total para garantir que você e seu filho tenham a melhor experiência de aprendizado.
-            </p>
-            <p className="text-[#27AE60] font-body text-[0.85rem] font-black uppercase tracking-wider flex items-center justify-center gap-2">
-              <span className="text-lg">✓</span> Satisfação garantida
-            </p>
           </div>
         </FadeInSection>
       </div>
