@@ -10,7 +10,7 @@ export function FeaturesSection() {
       <div className="max-w-5xl mx-auto space-y-16">
         <FadeInSection>
           <h2 className="text-3xl md:text-4xl text-center font-headline text-text leading-tight">
-            Tudo isso de graça pra você começar hoje
+            Ensine a fé ao seu filho de maneira leve, divertida e inesquecível
           </h2>
         </FadeInSection>
 
