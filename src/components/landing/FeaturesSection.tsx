@@ -41,7 +41,7 @@ export function FeaturesSection() {
                 <div className="h-[1px] bg-primary/20 flex-1"></div>
               </div>
 
-              <ul className="space-y-4 flex-1">
+              <ul className="space-y-4 mb-10 flex-1">
                 <li className="flex items-start gap-3 text-sm text-text-muted">
                   <Check className="w-5 h-5 text-[#27AE60] font-bold shrink-0" />
                   <span>Atividades Criativas e Educativas</span>
@@ -63,6 +63,12 @@ export function FeaturesSection() {
                   <span>Atualizações Gratuitas para Sempre</span>
                 </li>
               </ul>
+
+              <div className="pt-2">
+                <a href="#checkout" className="w-full inline-block bg-primary text-white font-extrabold uppercase py-4 rounded-md shadow-lg text-center transition-all duration-150 hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0">
+                  COMPRE AGORA!
+                </a>
+              </div>
             </div>
           </FadeInSection>
         </div>

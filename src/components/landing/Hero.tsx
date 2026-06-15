@@ -24,8 +24,8 @@ export function Hero() {
         </p>
         
         <div className="pt-8">
-          <a href="#download" className="inline-block btn-accent scale-110">
-            CLIQUE AQUI E BAIXE AGORA!
+          <a href="#checkout" className="inline-block btn-accent scale-110">
+            COMPRE AGORA!
           </a>
         </div>
       </div>
