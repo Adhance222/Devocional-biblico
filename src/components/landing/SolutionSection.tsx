@@ -9,14 +9,14 @@ export function SolutionSection() {
     <section className="bg-background py-20 px-4">
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12 md:gap-20">
         
-        <div className="relative w-full max-w-[320px] md:w-1/2 flex-shrink-0">
+        <div className="relative w-full max-w-[400px] md:w-1/2 flex-shrink-0">
           <FadeInSection direction="left">
-            <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-card border-4 border-white">
+            <div className="relative aspect-square w-full">
               <Image 
                 src="https://i.postimg.cc/7hndFBbx/Captura-de-tela-2026-06-14-221521.png" 
                 alt="Devocional Infantil"
                 fill
-                className="object-cover"
+                className="object-contain"
                 data-ai-hint="bible children"
               />
             </div>
