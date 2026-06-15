@@ -19,10 +19,6 @@ export function SolutionSection() {
                 className="object-cover"
                 data-ai-hint="bible children"
               />
-              <div className="absolute -top-6 -right-6 bg-primary-light text-text font-headline text-[10px] md:text-xs p-5 z-10 flex items-center justify-center text-center shadow-lg"
-                   style={{ clipPath: 'polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)' }}>
-                BAIXE<br/>GRÁTIS!
-              </div>
             </div>
           </FadeInSection>
         </div>

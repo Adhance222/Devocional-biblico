@@ -9,7 +9,6 @@ export function ProductDetail() {
     <section className="bg-background py-16 px-4">
       <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-16">
         <div className="relative w-full max-w-[280px] aspect-square flex-shrink-0">
-          <div className="star-badge">BAIXE GRÁTIS!</div>
           <div className="rounded-lg overflow-hidden shadow-card border-4 border-white h-full relative">
             {detailImage && (
               <Image
