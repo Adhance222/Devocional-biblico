@@ -4,7 +4,6 @@ import { SolutionSection } from '@/components/landing/SolutionSection';
 import { FeaturesSection } from '@/components/landing/FeaturesSection';
 import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
 import { CtaFinalSection } from '@/components/landing/CtaFinalSection';
-import { FooterForm } from '@/components/landing/FooterForm';
 
 export default function Home() {
   return (
@@ -15,7 +14,15 @@ export default function Home() {
       <FeaturesSection />
       <TestimonialsSection />
       <CtaFinalSection />
-      <FooterForm />
+      
+      {/* Rodapé Simples */}
+      <footer className="bg-primary-dark py-12 px-4 text-center">
+        <div className="max-w-4xl mx-auto space-y-4">
+          <p className="text-white/70 text-sm font-body">
+            © {new Date().getFullYear()} Academia Kids. Todos os direitos reservados.
+          </p>
+        </div>
+      </footer>
     </main>
   );
 }
