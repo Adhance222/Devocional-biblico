@@ -1,3 +1,4 @@
+
 'use client';
 
 import React from 'react';
@@ -8,11 +9,7 @@ export function Hero() {
     e.preventDefault();
     const element = document.getElementById('oferta');
     if (element) {
-      const topOffset = element.getBoundingClientRect().top + window.pageYOffset - 80;
-      window.scrollTo({
-        top: topOffset,
-        behavior: 'smooth'
-      });
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };
 
