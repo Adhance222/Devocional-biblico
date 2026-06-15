@@ -18,9 +18,6 @@ export function FeaturesSection() {
           {/* Card Central - Oferta Especial */}
           <FadeInSection direction="up" className="w-full max-w-md">
             <div className="bg-white rounded-[16px] p-6 md:p-8 shadow-[0_2px_16px_rgba(0,0,0,0.08)] relative h-full flex flex-col">
-              <div className="absolute top-4 right-4 bg-background-dark text-white rounded-[20px] px-3 py-1 text-xs font-bold">
-                7 DIAS
-              </div>
               <div className="flex items-center gap-2 mb-4">
                 <Gift className="w-5 h-5 text-primary" />
                 <span className="text-text-muted font-bold text-sm uppercase">Oferta Especial</span>

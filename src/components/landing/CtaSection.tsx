@@ -18,7 +18,6 @@ export function CtaSection() {
                   <Gift className="text-primary" />
                   <span>Oferta Especial</span>
                 </Custom.PlanName>
-                <Custom.Badge>7 DIAS</Custom.Badge>
               </div>
               <Custom.Description>
                 Material completo para um aprendizado transformador.
@@ -62,11 +61,11 @@ export function CtaSection() {
 
         <div className="space-y-6 max-w-2xl">
           <h2 className="text-2xl md:text-3xl leading-tight">
-            Baixe o <span className="text-secondary">Devocional Kids 7 Dias de Aventura na Bíblia</span> e comece agora a ensinar com mais confiança e propósito.
+            Adquira o <span className="text-secondary">Devocional Kids Aventura na Bíblia</span> e comece agora a ensinar com mais confiança e propósito.
           </h2>
 
           <div className="pt-4">
-            <a href="#download" className="inline-block btn-accent">
+            <a href="#checkout" className="inline-block btn-accent">
               QUERO ADQUIRIR AGORA!
             </a>
           </div>
