@@ -17,7 +17,7 @@ export function CtaFinalSection() {
           </p>
           
           <div className="pt-8">
-            <a href="https://checkoutseguro.ru/checkout/cmqeit8rg08ko01pwpum8uigy?offer=j7rodp5" className="inline-block bg-accent text-white font-extrabold uppercase py-5 px-12 rounded-md shadow-2xl text-lg transition-all duration-150 hover:-translate-y-1 hover:brightness-90 active:translate-y-0 scale-110">
+            <a href="#oferta" className="inline-block bg-accent text-white font-extrabold uppercase py-5 px-12 rounded-md shadow-2xl text-lg transition-all duration-150 hover:-translate-y-1 hover:brightness-90 active:translate-y-0 scale-110">
               COMPRE AGORA POR APENAS R$ 9,90!
             </a>
           </div>

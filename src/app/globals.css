@@ -11,6 +11,7 @@
     --border: 36 82% 48% / 0.1;
     --ring: 36 82% 48%;
     --radius: 0.75rem;
+    scroll-behavior: smooth;
   }
 }
 
