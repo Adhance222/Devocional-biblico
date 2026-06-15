@@ -4,18 +4,6 @@ import React from 'react';
 import Image from 'next/image';
 
 export function Hero() {
-  const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
-    const element = document.getElementById('oferta');
-    if (element) {
-      const topOffset = element.getBoundingClientRect().top + window.pageYOffset - 80;
-      window.scrollTo({
-        top: topOffset,
-        behavior: 'smooth'
-      });
-    }
-  };
-
   return (
     <section className="relative pt-32 pb-16 md:pt-40 md:pb-24 px-4 overflow-hidden min-h-[600px] flex items-center justify-center">
       <div className="absolute inset-0 z-0">
@@ -36,16 +24,6 @@ export function Hero() {
         <p className="text-white/95 text-lg md:text-xl max-w-2xl mx-auto font-body drop-shadow-sm">
           Ensine seu filho de forma leve e divertida! Com atividades e brincadeiras educativas, você terá mais clareza, segurança e criatividade para transmitir valores e ensinamentos importantes.
         </p>
-        
-        <div className="pt-8">
-          <a 
-            href="#oferta" 
-            onClick={handleScroll}
-            className="inline-block btn-accent scale-110"
-          >
-            Baixe agora e comece hoje mesmo!
-          </a>
-        </div>
       </div>
     </section>
   );
