@@ -3,7 +3,6 @@ import { ProductCards } from '@/components/landing/ProductCards';
 import { ProductDetail } from '@/components/landing/ProductDetail';
 import { CtaSection } from '@/components/landing/CtaSection';
 import { LessonGenerator } from '@/components/landing/LessonGenerator';
-import { EmailCapture } from '@/components/landing/EmailCapture';
 
 export default function Home() {
   return (
@@ -13,7 +12,11 @@ export default function Home() {
       <ProductDetail />
       <LessonGenerator />
       <CtaSection />
-      <EmailCapture />
+      <footer className="bg-primary py-8 px-4 text-center">
+        <div className="text-white/60 text-sm">
+          <p>© {new Date().getFullYear()} Academia Kids. Todos os direitos reservados.</p>
+        </div>
+      </footer>
     </main>
   );
 }
